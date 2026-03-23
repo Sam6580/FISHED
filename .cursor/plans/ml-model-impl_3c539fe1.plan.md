@@ -93,7 +93,7 @@ feature_vector = [mfcc_1_mean, ..., mfcc_13_mean, rms_energy, spectral_centroid_
     - runs the same feature extraction as training
     - runs the model
     - maps probability to:
-      - `status`: `Normal` vs `Stressed`
+      - `status`: `Normal` vs `Stress`
       - `PSI` (demo-friendly): start with a direct mapping like `PSI = stress_proba * 100` (PRD describes PSI as a weighted score; we can refine weighting later once feature-level weights are defined)
 
 ## Streamlit “real-time” MVP (mock input now)
